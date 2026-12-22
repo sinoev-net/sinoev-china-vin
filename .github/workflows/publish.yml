@@ -1,0 +1,46 @@
+name: Publish sinoev-china-vin packages
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish-npm:
+    name: Publish npm package
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          registry-url: "https://registry.npmjs.org"
+      - working-directory: npm
+        run: |
+          npm install --no-save esbuild typescript
+          npx esbuild src/index.ts --bundle --format=esm --platform=neutral --target=es2022 --outfile=dist/index.mjs
+          npx esbuild src/index.ts --bundle --format=cjs --platform=node --target=node18 --outfile=dist/index.cjs
+          npx esbuild src/cli.ts --bundle --format=esm --platform=node --target=node18 --banner:js="#!/usr/bin/env node" --outfile=dist/cli.mjs
+          npx tsc -p tsconfig.json
+          npm publish --provenance --access public
+
+  publish-pypi:
+    name: Publish PyPI package
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - working-directory: pypi
+        run: |
+          python -m pip install --upgrade pip build
+          python -m build --outdir dist
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: pypi/dist
