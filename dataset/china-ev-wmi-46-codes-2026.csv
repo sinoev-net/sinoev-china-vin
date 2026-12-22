@@ -1,0 +1,47 @@
+wmi,brand,manufacturer,prefix_family,online_self_serve,brand_slug,wmi_slug,brand_url,wmi_url
+LGX,BYD,"BYD Auto Co., Ltd.",L,true,byd,lgx,https://www.sinoev.net/vin/brands/byd?utm_source=open_dataset&utm_campaign=wmi_v14,https://www.sinoev.net/vin/wmi/lgx?utm_source=open_dataset&utm_campaign=wmi_v14
+LC0,BYD,BYD Auto Industry Company Limited,L,true,byd,lc0,https://www.sinoev.net/vin/brands/byd?utm_source=open_dataset&utm_campaign=wmi_v14,https://www.sinoev.net/vin/wmi/lc0?utm_source=open_dataset&utm_campaign=wmi_v14
+L6T,Zeekr / Geely,Zhejiang Geely Holding Group,L,true,zeekr,l6t,https://www.sinoev.net/vin/brands/zeekr?utm_source=open_dataset&utm_campaign=wmi_v14,https://www.sinoev.net/vin/wmi/l6t?utm_source=open_dataset&utm_campaign=wmi_v14
+LB3,Geely,"Zhejiang Geely Automobile Co., Ltd.",L,true,geely,,https://www.sinoev.net/vin/brands/geely?utm_source=open_dataset&utm_campaign=wmi_v14,
+LW4,Li Auto,Li Auto Inc. (Beijing CHJ Automotive),L,true,li-auto,lw4,https://www.sinoev.net/vin/brands/li-auto?utm_source=open_dataset&utm_campaign=wmi_v14,https://www.sinoev.net/vin/wmi/lw4?utm_source=open_dataset&utm_campaign=wmi_v14
+HLX,Li Auto,Li Auto Inc. (Independent MIIT H-prefix),H,false,li-auto,,https://www.sinoev.net/vin/brands/li-auto?utm_source=open_dataset&utm_campaign=wmi_v14,
+LSJ,MG / SAIC,"SAIC Motor Passenger Vehicle Co., Ltd.",L,true,mg,lsj,https://www.sinoev.net/vin/brands/mg?utm_source=open_dataset&utm_campaign=wmi_v14,https://www.sinoev.net/vin/wmi/lsj?utm_source=open_dataset&utm_campaign=wmi_v14
+L1N,XPeng,"Guangzhou Xiaopeng Motors Technology Co., Ltd.",L,true,xpeng,l1n,https://www.sinoev.net/vin/brands/xpeng?utm_source=open_dataset&utm_campaign=wmi_v14,https://www.sinoev.net/vin/wmi/l1n?utm_source=open_dataset&utm_campaign=wmi_v14
+LMV,XPeng,XPeng Motors (Early Haima Production),L,true,xpeng,,https://www.sinoev.net/vin/brands/xpeng?utm_source=open_dataset&utm_campaign=wmi_v14,
+LNB,Xiaomi / BAIC,BAIC Motor / Beijing Automotive Group,L,true,xiaomi,,https://www.sinoev.net/vin/brands/xiaomi?utm_source=open_dataset&utm_campaign=wmi_v14,
+HXM,Xiaomi,"Xiaomi Auto Technology Co., Ltd. (Independent MIIT H-prefix)",H,false,xiaomi,,https://www.sinoev.net/vin/brands/xiaomi?utm_source=open_dataset&utm_campaign=wmi_v14,
+LJ1,NIO / JAC,Anhui Jianghuai Automobile Group (JAC / NIO),L,true,nio,,https://www.sinoev.net/vin/brands/nio?utm_source=open_dataset&utm_campaign=wmi_v14,
+HJN,NIO,"NIO Technology (Anhui) Co., Ltd. (Independent MIIT H-prefix)",H,false,nio,,https://www.sinoev.net/vin/brands/nio?utm_source=open_dataset&utm_campaign=wmi_v14,
+LFV,FAW-Volkswagen,"FAW-Volkswagen Automotive Co., Ltd.",L,true,volkswagen,lfv,https://www.sinoev.net/vin/brands/volkswagen?utm_source=open_dataset&utm_campaign=wmi_v14,https://www.sinoev.net/vin/wmi/lfv?utm_source=open_dataset&utm_campaign=wmi_v14
+LSV,SAIC Volkswagen,"SAIC Volkswagen Automotive Co., Ltd.",L,true,volkswagen,lsv,https://www.sinoev.net/vin/brands/volkswagen?utm_source=open_dataset&utm_campaign=wmi_v14,https://www.sinoev.net/vin/wmi/lsv?utm_source=open_dataset&utm_campaign=wmi_v14
+LRW,Tesla China,"Tesla (Shanghai) Co., Ltd.",L,true,tesla,lrw,https://www.sinoev.net/vin/brands/tesla?utm_source=open_dataset&utm_campaign=wmi_v14,https://www.sinoev.net/vin/wmi/lrw?utm_source=open_dataset&utm_campaign=wmi_v14
+LVV,Chery,"Chery Automobile Co., Ltd.",L,true,chery,lvv,https://www.sinoev.net/vin/brands/chery?utm_source=open_dataset&utm_campaign=wmi_v14,https://www.sinoev.net/vin/wmi/lvv?utm_source=open_dataset&utm_campaign=wmi_v14
+LVT,Chery / Jetour,"Chery Automobile Co., Ltd. (Jetour & Commercial)",L,true,chery,,https://www.sinoev.net/vin/brands/chery?utm_source=open_dataset&utm_campaign=wmi_v14,
+LFZ,Leapmotor,"Zhejiang Leapmotor Technology Co., Ltd.",L,true,leapmotor,,https://www.sinoev.net/vin/brands/leapmotor?utm_source=open_dataset&utm_campaign=wmi_v14,
+LM8,AITO / Seres,"Seres Automobile Co., Ltd.",L,true,aito,,https://www.sinoev.net/vin/brands/aito?utm_source=open_dataset&utm_campaign=wmi_v14,
+LS6,Changan / Deepal,"Chongqing Changan Automobile Co., Ltd.",L,true,deepal,ls6,https://www.sinoev.net/vin/brands/deepal?utm_source=open_dataset&utm_campaign=wmi_v14,https://www.sinoev.net/vin/wmi/ls6?utm_source=open_dataset&utm_campaign=wmi_v14
+LS4,Changan,"Chongqing Changan Automobile Co., Ltd.",L,true,changan,,https://www.sinoev.net/vin/brands/changan?utm_source=open_dataset&utm_campaign=wmi_v14,
+LS5,Changan,"Chongqing Changan Automobile Co., Ltd.",L,true,changan,,https://www.sinoev.net/vin/brands/changan?utm_source=open_dataset&utm_campaign=wmi_v14,
+LTV,FAW Toyota,"FAW Toyota Motor Co., Ltd.",L,true,toyota,,https://www.sinoev.net/vin/brands/toyota?utm_source=open_dataset&utm_campaign=wmi_v14,
+LVG,GAC Toyota,"GAC Toyota Motor Co., Ltd.",L,true,toyota,,https://www.sinoev.net/vin/brands/toyota?utm_source=open_dataset&utm_campaign=wmi_v14,
+LHG,GAC Honda,"GAC Honda Automobile Co., Ltd.",L,true,honda,,https://www.sinoev.net/vin/brands/honda?utm_source=open_dataset&utm_campaign=wmi_v14,
+LVH,Dongfeng Honda,"Dongfeng Honda Automobile Co., Ltd.",L,true,honda,,https://www.sinoev.net/vin/brands/honda?utm_source=open_dataset&utm_campaign=wmi_v14,
+LNA,GAC Aion,"GAC Aion New Energy Automobile Co., Ltd.",L,true,gac-aion,,https://www.sinoev.net/vin/brands/gac-aion?utm_source=open_dataset&utm_campaign=wmi_v14,
+LMG,GAC Motor,"GAC Motor Co., Ltd.",L,true,gac-aion,,https://www.sinoev.net/vin/brands/gac-aion?utm_source=open_dataset&utm_campaign=wmi_v14,
+LGW,GWM / Tank / Haval,"Great Wall Motor Co., Ltd.",L,true,gwm,,https://www.sinoev.net/vin/brands/gwm?utm_source=open_dataset&utm_campaign=wmi_v14,
+LDP,Voyah / Dongfeng,Dongfeng Motor Corporation (Voyah),L,true,voyah,,https://www.sinoev.net/vin/brands/voyah?utm_source=open_dataset&utm_campaign=wmi_v14,
+LBV,BMW Brilliance,BMW Brilliance Automotive Ltd.,L,true,,,,
+LE4,Beijing Benz,"Beijing Benz Automotive Co., Ltd.",L,true,,,,
+LDC,Dongfeng Peugeot-Citroen,"Dongfeng Peugeot-Citroen Automobile Co., Ltd.",L,true,,,,
+LZW,Wuling / SGMW,"SAIC-GM-Wuling Automobile Co., Ltd.",L,true,,,,
+LGB,Dongfeng Nissan,"Dongfeng Motor Co., Ltd. (Nissan)",L,true,,,,
+LFP,FAW Hongqi / Bestune,"FAW Car Co., Ltd.",L,true,,,,
+LJD,Yueda Kia,"Jiangsu Yueda Kia Motors Co., Ltd.",L,true,,,,
+LBE,Beijing Hyundai,"Beijing Hyundai Motor Co., Ltd.",L,true,,,,
+LVS,Changan Ford,"Changan Ford Automobile Co., Ltd.",L,true,,,,
+LSG,SAIC GM,"SAIC General Motors Corp., Ltd.",L,true,,,,
+LDN,Dongfeng,Dongfeng Motor Corporation,L,true,,,,
+LN8,China Manufacturer,China Passenger Vehicle Manufacturer (LN8),L,true,,,,
+LA9,China Specialty EV,China Low-Volume / Specialty EV Manufacturer (LA9),L,true,,,,
+L2C,Chery Jaguar Land Rover,"Chery Jaguar Land Rover Automotive Co., Ltd.",L,true,,,,
+LLV,Lifan / Livan,Chongqing Lifan / Livan Automotive,L,true,,,,
