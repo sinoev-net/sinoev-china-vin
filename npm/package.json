@@ -1,0 +1,53 @@
+{
+  "name": "sinoev-china-vin",
+  "version": "1.0.0",
+  "description": "Offline ISO 3779 check-digit validator, 46-brand China EV/NEV WMI decoder (L & H prefix), Cyrillic homoglyph normalizer, and SinoEV VIN lookup URL builder.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "bin": {
+    "sinoev-vin": "./dist/cli.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "vin",
+    "vin-decoder",
+    "china-ev",
+    "nev",
+    "wmi",
+    "iso-3779",
+    "byd",
+    "zeekr",
+    "xpeng",
+    "nio",
+    "li-auto",
+    "xiaomi",
+    "sinoev"
+  ],
+  "homepage": "https://www.sinoev.net/vin",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sinoev-net/sinoev-china-vin.git",
+    "directory": "npm"
+  },
+  "bugs": {
+    "url": "https://github.com/sinoev-net/sinoev-china-vin/issues"
+  },
+  "author": "SHINENUX HONGKONG COMPANY LIMITED <vin@sinoev.net>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
