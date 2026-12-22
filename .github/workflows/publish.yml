@@ -22,7 +22,7 @@ jobs:
           registry-url: "https://registry.npmjs.org"
       - working-directory: npm
         run: |
-          npm install --no-save esbuild typescript
+          npm install --no-save esbuild typescript @types/node
           npx esbuild src/index.ts --bundle --format=esm --platform=neutral --target=es2022 --outfile=dist/index.mjs
           npx esbuild src/index.ts --bundle --format=cjs --platform=node --target=node18 --outfile=dist/index.cjs
           npx esbuild src/cli.ts --bundle --format=esm --platform=node --target=node18 --banner:js="#!/usr/bin/env node" --outfile=dist/cli.mjs
